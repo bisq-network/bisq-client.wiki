@@ -1,1 +1,1 @@
-Welcome to the bisq-mobile wiki!
+This wiki covers technical details of the bisq-mobile project.
