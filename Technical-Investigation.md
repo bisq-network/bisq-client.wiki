@@ -1,12 +1,27 @@
-This page attempts to answers questions around technical aspects and considerations.
+This page covers technical aspects and considerations for implementing the application.
 
 ## Native vs Cross-Platform Framework
-- Does it make sense to utilize a cross-platform framework in order to support multiple platforms from a single code base?
-- If so, what framework makes the most sense? (based on deciding factors such as project maturity, popularity, support, performance, language)
-- If we decide on using a framework, can we use it to develop a single UI that supports all platforms, not just mobile (i.e. desktop, web, and mobile)?
+It makes sense to utilize a cross-platform framework for building the application in order to get support for multiple platforms out of the box from a single code base. Implementing a native application (i.e. Swift for iOS, Kotlin for Java) would double the amount of work required to support each platform. Additionally, some frameworks provide support for web and desktop so this could potentially become a universal UI for Bisq, not just for mobile.
+
+There are numerous frameworks available so an evaluation and comparison is necessary of the most popular frameworks, for which I found the following:
+| Framework | Supported Platforms`*` | Language | Mature | Popular | Longevity | Support |
+| :-------- | :--------------------: | :------: | :----: | :-----: | :-------: | :-----: |
+| [React Native](https://reactnative.dev/) | iOS, Android | JavaScript | :heavy_check_mark: | :question: | :question: | :question: |
+| [Flutter](https://flutter.dev/) | iOS, Android, web, desktop | Dart | :question: | :question: | :question: | :question: |
+| [Ionic Framework](https://ionicframework.com) | iOS, Android, web, desktop | Typescript | :question: | :question: | :question: | :question: |
+| [Xamarin](https://dotnet.microsoft.com/apps/xamarin) | Android, iOS, Windows | C# | :question: | :question: | :question: | :question: |
+| [Cordova](https://cordova.apache.org/) | Android, iOS, Windows | HTML5, CSS3, JavaScript | :question: | :question: | :question: | :question: |
+
+`*` Native support, no external frameworks or third party projects required.
+
+Based on the above comparison:
+- If we also want to support web and desktop platforms, we should choose either Flutter or Ionic Framework.
+- Flutter uses a relatively obscure programming language (Dart), so may not be the best choice since finding contributors experienced with it may prove challenging.
+- Since it is a lot easier to find contributors experienced with Javascript/Typescript, it would make sense to choose Ionic Framework.
 
 ## UI Design
-- How much effort would it be to incorporate the UI designs provided by Pedro, as shown in [this proposal](https://github.com/bisq-network/proposals/issues/139)?
+- Ideally, we should attempt to incorporate the UI designs provided by Pedro, as shown in [this proposal](https://github.com/bisq-network/proposals/issues/139).
+- Where are the full designs located?
 
 ## Communication with the Bisq Client
 - Should we utilize the Bisq GRPC or HTTP API?
@@ -18,4 +33,4 @@ This page attempts to answers questions around technical aspects and considerati
 - How can we support non-Google Android devices that do not have the Google Play services installed (i.e. CalyxOS, GrapheneOS, LineageOS) which are unable to utilize the Google push notification service?
 
 ## Integrated Bisq Client
-- What is needed to support a truly independent app without the need of an external Bisq client? It might be possible to embed the current Bisq headless app into Android, since it is written in Java, but do we have any options for iOS?
+- What would be needed to support a truly independent app without the need of an external Bisq client? It might be possible to embed the current Bisq headless app into Android, since it is written in Java, but do we have any options for iOS?
