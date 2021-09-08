@@ -1,1 +1,1 @@
-This wiki covers technical details of the bisq-mobile project.
+This wiki covers technical details of the bisq-client project.
