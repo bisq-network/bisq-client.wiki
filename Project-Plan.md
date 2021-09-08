@@ -7,16 +7,16 @@ To develop a fully featured cross-platform mobile application capable of interac
 - Allow users to perform actions deemed necessary directly from within the mobile app.
 
 # Milestones
-In order to deliver a fully featured app, milestones are defined to work towards a fully featured app. Each milestone is intended to be completed sequentially and may be delivered across several subsequent releases. Note, features not specifically mentioned in any milestone may be added during a milestone to complement another feature or on an as-needed basis.
+In order to iterate towards a fully featured app, milestones are defined with a subset of functionality. Each milestone is intended to be completed sequentially and may be delivered across several releases. Note, features not specifically mentioned in any milestone may be added during a milestone to complement another feature or on an as-needed basis.
 
 ## Milestone 1: Minimum viable product (MVP)
-To be considered an MVP, we need the equivalent feature set to the existing mobile app. The following features are to be included in this milestone:
-- Connect to and communicate with an externally running Bisq instance
-- Receive notifications of important events (e.g. offer alert, offer taken, trade status changed, message received, etc)
-
-## Milestone 2: Address concerns that may reduce support cases
-Since a majority of support cases concern open trades, implement features that may help to reduce the amount of support cases. The following features are to be included in this milestone:
+To be considered an MVP, we need the equivalent feature set to the existing mobile app (receive push notifications) as well as the ability to connect to an externally running Bisq instance and view open trades. The following features are to be included in this milestone:
+- Receive OS native push notification alerts (e.g. new offer, offer taken, trade status changed, message received, etc)
+- Connect to and communicate with an externally running Bisq instance via Tor
 - View open trades (i.e. status)
+
+## Milestone 2: Add features that should help reduce support cases
+Since a majority of support cases concern open trades, implement features that should help to reduce the amount of support cases. The following features are to be included in this milestone:
 - Manage open trades (confirm payment received, acknowledge payment sent)
 - Request trade mediation/arbitration
 - Initiate and respond to peer messages
@@ -34,11 +34,11 @@ Allowing users to take and make offers directly from within the mobile app may h
 - Make offer
 
 ## Milestone 5: Manage funds
-Being able to receive funds would allow users to quickly fund their wallet if they have insufficient funds for an offer. The following features are to be included in this milestone:
+Being able to receive funds would allow users to quickly fund their wallet if they have insufficient funds to take an offer. The following features are to be included in this milestone:
 - Receive funds
 - Send funds
 
 ## Milestone 6: Manage accounts
-Being able to add an account would allow users to quickly add a new account type. The following features are to be included in this milestone:
+Being able to add an account would allow users to quickly add a new account type if they see an offer for which they don't currently have an account for. The following features are to be included in this milestone:
 - Add account (fiat and altcoin)
 - Remove account
