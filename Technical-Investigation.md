@@ -1,3 +1,5 @@
+This page attempts to answers questions around technical aspects and considerations.
+
 ## Native vs Cross-Platform Framework
 - Does it make sense to utilize a cross-platform framework in order to support multiple platforms from a single code base?
 - If so, what framework makes the most sense? (based on deciding factors such as project maturity, popularity, support, performance, language)
