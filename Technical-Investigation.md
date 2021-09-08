@@ -1,15 +1,16 @@
-There are several technical aspects that need to be investigated.
-
 ## Native vs cross-platform framework
 - Does it make sense to utilize a cross-platform framework in order to support multiple platforms from a single code base?
-- What framework makes the most sense? (maturity, popularity, support, performance, language choice)
-- Would we also be able to support desktop and web?
+- If so, what framework makes the most sense? (based on deciding factors such as project maturity, popularity, support, performance, language)
+- If we decide on using a framework, can we use it to develop a single UI that supports all platforms, not just mobile (i.e. desktop, web, and mobile)?
 
-## Communication with the Bisq client/daemon
-- Utilize the Bisq API - GRPC or HTTP API?
-- Does it support everything that we need?
-- I am not sure what authentication support the Bisq API currently supports
-- What would the pairing process be like from a headless client. Can we generate a QR code? Or would we need to run in desktop mode initially?
+## Communication with the Bisq client
+- Should we utilize the Bisq GRPC or HTTP API?
+- What functionality is missing from the API that would be needed for the mobile app? (is authentication implemented?)
+- How would the pairing process work? We should be able to scan a QR code from the desktop application, but what about when running a headless client?
 
-## Bisq client/daemon independence
-What is needed to support a truly independent app without the need of an external Bisq client/daemon? Might be possible to embed the current Bisq headless app into Android - since it is written in Java, but what are our options for iOS?
+## Integrated Bisq client
+What is needed to support a truly independent app without the need of an external Bisq client? It might be possible to embed the current Bisq headless app into Android, since it is written in Java, but do we have any options for iOS?
+
+## Push Notifications
+- We should be able to utilize the existing mobile relay node to send iOS and Android push notifications, but are there any changes required to the service?
+- How can we support non-Google Android devices that do not have the Google Play services installed (i.e. CalyxOS, GrapheneOS, LineageOS) which are unable to utilize the Google push notification service?
