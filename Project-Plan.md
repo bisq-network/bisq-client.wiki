@@ -1,3 +1,5 @@
+> _This project plan is based on [this proposal](https://github.com/bisq-network/proposals/issues/342)._
+
 # Objective
 To develop a fully featured cross-platform mobile application capable of interacting with the Bisq network with the ultimate goal of integrating a Bisq instance natively and not require connecting to an external instance.
 
