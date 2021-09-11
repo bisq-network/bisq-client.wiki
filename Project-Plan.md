@@ -1,21 +1,23 @@
 > _This project plan is based on [this proposal](https://github.com/bisq-network/proposals/issues/342)._
 
 # Objective
-To develop a fully featured cross-platform mobile application capable of interacting with the Bisq network with the ultimate goal of integrating a Bisq instance natively and not require connecting to an external instance.
+To develop a fully featured cross-platform graphical user interface to the Bisq network.
 
 # Goals
-- Support both major mobile platforms: iOS and Android.
-- Support privacy focused Android-based alternatives, primarily CalyxOS and GrapheneOS.
-- Allow users to perform actions deemed necessary directly from within the mobile app.
+- Provide a client for Windows, macOS, and Linux desktop environments.
+- Provide a client for the major mobile platforms: iOS and Android.
+- Provide a web-based application.
+- Support Android-based alternatives, primarily CalyxOS and GrapheneOS.
+- Integrate a Bisq instance natively into mobile clients so as not to require connecting to an external instance.
 
 # Milestones
-In order to iterate towards a fully featured app, milestones are defined with a subset of functionality. Each milestone is intended to be completed sequentially and may be delivered across several releases. Note, features not specifically mentioned in any milestone may be added during a milestone to complement another feature or on an as-needed basis.
+In order to iterate towards a fully featured app, milestones are defined with incremental functionality. Each milestone is intended to be completed sequentially and may be delivered across several releases. Note, features not specifically mentioned in any milestone may be added during a milestone to complement another feature or on an as-needed basis. Initially the target audience will be mobile users as we need to improve upon the existing mobile app. It will likely not be targeted for other platforms until we have implemented enough functionality to be considered a suitable alternative to the existing desktop client.
 
 ## Milestone 1: Minimum viable product (MVP)
-To be considered an MVP, we need the equivalent feature set to the existing mobile app (receive push notifications) as well as the ability to connect to an externally running Bisq instance and view open trades. The following features are to be included in this milestone:
+To be considered an MVP, we need the equivalent feature set to the existing mobile app (receive push notifications) as well as the ability to connect to an externally running Bisq instance and retrieve some basic information. The following features are to be included in this milestone:
 - Receive OS native push notification alerts (e.g. new offer, offer taken, trade status changed, message received, etc)
-- Connect to and communicate with an externally running Bisq instance via Tor
-- View open trades (i.e. status)
+- Connect to and communicate with an externally running Bisq instance
+- View active trades (i.e. status)
 
 ## Milestone 2: Add features that should help reduce support cases
 Since a majority of support cases concern open trades, implement features that should help to reduce the amount of support cases. The following features are to be included in this milestone:
