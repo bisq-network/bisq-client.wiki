@@ -19,6 +19,9 @@ Based on the above comparison, the following conclusions can be made:
 - If we also want to support web and desktop platforms, in addition to mobile, that limits our selection as not all frameworks support them natively. Some may have external frameworks or plugins to provide support for additional platforms, but that poses a potential risk of abandonment or incomplete support.
 - Most frameworks use Javascript. It would be wise to stick with Javascript since it would allow for easier migration between frameworks if necessary. Additionally, it would make finding contributors easier as Javascript is very common.
 
+## Security Concerns
+What are the security concerns with going with a Javascript framework?
+
 ## UI Design
 Ideally, we should attempt to incorporate the UI designs provided by Pedro, as shown in [this proposal](https://github.com/bisq-network/proposals/issues/139).
 
