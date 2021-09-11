@@ -2,16 +2,16 @@
 It makes sense to utilize a cross-platform framework for building the application in order to get support for multiple platforms out of the box from a single code base. Implementing a native application (i.e. Swift for iOS, Kotlin for Java) would double the amount of work required to support each platform. Additionally, some frameworks provide support for web and desktop so this could potentially become a universal UI for Bisq, not just for mobile.
 
 There are numerous frameworks available so an evaluation and comparison is necessary of the most common/popular frameworks, for which I found the following:
-| Framework | Supported Platforms`*` | Language | License | Mature | Popular | Active Development |
-| :-------- | :--------------------: | :------: | :-----: | :----: | :-----: | :----------------: |
-| [React Native](https://reactnative.dev) | Android, iOS | JavaScript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| [Flutter](https://flutter.dev) | Android, iOS, web, desktop | Dart | BSD-3-Clause | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| [Ionic Framework](https://ionicframework.com) | Android, iOS, web, desktop | JavaScript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| [Xamarin](https://dotnet.microsoft.com/apps/xamarin) | Android, iOS, Windows | C# | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| [Cordova](https://cordova.apache.org) | Android, iOS, Windows | JavaScript | Apache 2.0 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| [NativeScript](https://nativescript.org) | Android, iOS | JavaScript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| [Framework7](https://framework7.io) | Android, iOS, web, desktop | Javascript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| [Meteor](https://www.meteor.com) | Android, iOS, web, desktop | Javascript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Framework | Supported Platforms`*` | Language | License | Mature | Popular | Active Development | Native UI Components |
+| :-------- | :--------------------: | :------: | :-----: | :----: | :-----: | :----------------: | :---------------: |
+| [React Native](https://reactnative.dev) | Android, iOS | JavaScript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :question: |
+| [Flutter](https://flutter.dev) | Android, iOS, web, desktop | Dart | BSD-3-Clause | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :question: |
+| [Ionic Framework](https://ionicframework.com) | Android, iOS, web, desktop | JavaScript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :question: |
+| [Xamarin](https://dotnet.microsoft.com/apps/xamarin) | Android, iOS, Windows | C# | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :question: |
+| [Cordova](https://cordova.apache.org) | Android, iOS, Windows | JavaScript | Apache 2.0 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :question: |
+| [NativeScript](https://nativescript.org) | Android, iOS | JavaScript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :question: |
+| [Framework7](https://framework7.io) | Android, iOS, web, desktop | Javascript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :question: |
+| [Meteor](https://www.meteor.com) | Android, iOS, web, desktop | Javascript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :question: |
 
 `*` Native support, no external frameworks or plugins required.
 
@@ -19,8 +19,16 @@ Based on the above comparison, the following conclusions can be made:
 - If we also want to support web and desktop platforms, in addition to mobile, that limits our selection as not all frameworks support them natively. Some may have external frameworks or plugins to provide support for additional platforms, but that poses a potential risk of abandonment or incomplete support.
 - Most frameworks use Javascript. It would be wise to stick with Javascript since it would allow for easier migration between frameworks if necessary. Additionally, it would make finding contributors easier as Javascript is very common.
 
+## Necessary Libraries
+Does Javascript have the libraries that will be needed and are they compatible with the above frameworks?
+- GRPC
+- Tor
+
 ## Security Concerns
-What are the security concerns with going with a Javascript framework?
+- What are the security concerns with going with a Javascript framework? I suppose malicious third party libraries, like have been introduced into npm in the past. Is there any other well known Bitcoin software built on Javascript?
+- Do dependent libraries get bundled with the application?
+- Do we get control of the library versions that get bundled?
+- Can we perform a consistency check (i.e. hash) of each library?
 
 ## UI Design
 Ideally, we should attempt to incorporate the UI designs provided by Pedro, as shown in [this proposal](https://github.com/bisq-network/proposals/issues/139).
