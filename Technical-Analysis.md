@@ -20,7 +20,7 @@ Based on the above comparison, the following conclusions can be made:
 - Most frameworks use Javascript. It would be wise to stick with Javascript since it would allow for easier migration between frameworks if necessary. Additionally, it would make finding contributors easier as Javascript is very common.
 
 ## Necessary Libraries
-Does Javascript have the libraries that will be needed and are they compatible with the above frameworks?
+Does Javascript have the necessary libraries and are they compatible with the chosen framework?
 - GRPC
 - Tor
 
