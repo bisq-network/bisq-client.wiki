@@ -8,7 +8,6 @@ To develop a fully featured cross-platform graphical user interface to the Bisq 
 - Provide a client for the major mobile platforms: iOS and Android.
 - Provide a web-based application.
 - Support Android-based alternatives, primarily CalyxOS and GrapheneOS.
-- Integrate a Bisq instance natively into mobile clients so as not to require connecting to an external instance.
 
 # Milestones
 In order to iterate towards a fully featured app, milestones are defined with incremental functionality. Each milestone is intended to be completed sequentially and may be delivered across several releases. Note, features not specifically mentioned in any milestone may be added during a milestone to complement another feature or on an as-needed basis. Initially the target audience will be mobile users as we need to improve upon the existing mobile app. It will likely not be targeted for other platforms until we have implemented enough functionality to be considered a suitable alternative to the existing desktop client.
