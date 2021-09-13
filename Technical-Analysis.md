@@ -27,11 +27,12 @@ We need to consider if there are necessary libraries available for Javascript, p
 | Tor | :heavy_check_mark: | https://start9labs.medium.com/introducing-capacitor-tor-a-capacitor-plugin-for-integrating-tor-into-ionic-apps-c783166067df |
 
 ## Security Concerns
-The biggest concern with using a Javascript based framework is malicious third party packages being included inadvertently, like have been introduced into npm in the past.
 
-Like is done with Bisq by utilizing Gradle Witness to verify dependencies, there is a tool that will verify npm packages. Reference: https://hackernoon.com/what-if-we-could-verify-npm-packages-c2a319cff758
+### Malicious Third Party Packages
+A major concern when using a Javascript based framework is malicious third party packages being included inadvertently, like have been introduced into npm in the past. Like is done with Bisq by utilizing Gradle Witness to verify dependencies, there is a tool that will verify npm packages, as described [here](https://hackernoon.com/what-if-we-could-verify-npm-packages-c2a319cff758). Also, [BitcoinJS](https://github.com/bitcoinjs/bitcoinjs-lib) is a popular Bitcoin Javascript library from which we could use as an example of how to include/verify dependent packages.
 
-[BitcoinJS](https://github.com/bitcoinjs/bitcoinjs-lib) is a popular Bitcoin Javascript library, from which we could use as an example of how to include/verify dependent packages.
+### Web Application Security Risks
+When developing a web application, there are security risks to consider such as those detailed by the [OWASP top 10](https://owasp.org/www-project-top-ten/). These risks will need to be considered during development and undergo in depth security testing before we could be confident releasing a web application.
 
 ## UI Design
 Ideally, we should attempt to incorporate the UI designs provided by Pedro, as shown in [this proposal](https://github.com/bisq-network/proposals/issues/139).
