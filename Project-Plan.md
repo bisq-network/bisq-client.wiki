@@ -1,7 +1,7 @@
 > _This project plan is based on [this proposal](https://github.com/bisq-network/proposals/issues/342)._
 
 # Objective
-To develop a fully featured cross-platform graphical user interface to the Bisq network.
+To develop a fully featured cross-platform graphical user interface to the Bisq network supporting mobile, desktop, and web clients.
 
 # Goals
 - Provide a client for Windows, macOS, and Linux desktop environments.
