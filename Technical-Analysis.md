@@ -12,7 +12,7 @@ There are numerous frameworks available so an evaluation and comparison is neces
 | [NativeScript](https://nativescript.org) | Android, iOS | JavaScript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_multiplication_x: |
 | [Framework7](https://framework7.io) | Android, iOS, web, desktop | Javascript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_multiplication_x: |
 | [Meteor](https://www.meteor.com) | Android, iOS, web, desktop | Javascript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_multiplication_x: |
-| [Kotlin Multi Mobile (KMM)](https://kotlinlang.org/docs/multiplatform.html) | Android, iOS, web, desktop | Kotlin | Apache 2.0 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [Kotlin Multiplatform Mobile (KMM)](https://kotlinlang.org/docs/multiplatform.html) | Android, iOS, web, desktop | Kotlin | Apache 2.0 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
 `*` Native support, no external frameworks or plugins required.
 
