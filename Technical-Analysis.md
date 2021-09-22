@@ -1,41 +1,44 @@
 ## Native vs Cross-Platform Framework
-It makes sense to utilize a cross-platform framework for building the application in order to get support for multiple platforms out of the box from a single code base. Implementing a native application (i.e. Swift for iOS, Kotlin for Java) would double the amount of work required to support each platform. Additionally, some frameworks provide support for web and desktop so this could potentially become a universal UI for Bisq, not just for mobile.
+It makes sense to utilize a cross-platform framework for building the application in order to get support for multiple platforms out of the box from a single code base. Implementing a purely native application (i.e. Swift for iOS, Kotlin for Android) would double the amount of work required to support each platform. Additionally, some frameworks provide support for web and desktop so this could potentially become a universal UI for Bisq, not just for mobile.
 
 There are numerous frameworks available so an evaluation and comparison is necessary of the most common/popular frameworks, for which I found the following:
-| Framework | Supported Platforms`*` | Language | License | Mature | Popular | Active Development |
-| :-------- | :--------------------: | :------: | :-----: | :----: | :-----: | :----------------: |
-| [React Native](https://reactnative.dev) | Android, iOS | JavaScript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| [Flutter](https://flutter.dev) | Android, iOS, web, desktop | Dart | BSD-3-Clause | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| [Ionic Framework](https://ionicframework.com) | Android, iOS, web, desktop | JavaScript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| [Xamarin](https://dotnet.microsoft.com/apps/xamarin) | Android, iOS, Windows | C# | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| [Cordova](https://cordova.apache.org) | Android, iOS, Windows | JavaScript | Apache 2.0 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| [NativeScript](https://nativescript.org) | Android, iOS | JavaScript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| [Framework7](https://framework7.io) | Android, iOS, web, desktop | Javascript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| [Meteor](https://www.meteor.com) | Android, iOS, web, desktop | Javascript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Framework | Supported Platforms`*` | Language | License | Mature | Popular | Active Development | Native UI Components |
+| :-------- | :--------------------: | :------: | :-----: | :----: | :-----: | :----------------: | :------------------: |
+| [React Native](https://reactnative.dev) | Android, iOS | JavaScript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [Flutter](https://flutter.dev) | Android, iOS, web, desktop | Dart | BSD-3-Clause | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [Ionic Framework](https://ionicframework.com) | Android, iOS, web, desktop | JavaScript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_multiplication_x: |
+| [Xamarin](https://dotnet.microsoft.com/apps/xamarin) | Android, iOS, Windows | C# | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [Cordova](https://cordova.apache.org) | Android, iOS, Windows | JavaScript | Apache 2.0 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_multiplication_x: |
+| [NativeScript](https://nativescript.org) | Android, iOS | JavaScript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_multiplication_x: |
+| [Framework7](https://framework7.io) | Android, iOS, web, desktop | Javascript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_multiplication_x: |
+| [Meteor](https://www.meteor.com) | Android, iOS, web, desktop | Javascript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_multiplication_x: |
+| [Kotlin Multi Platform (KMP)](https://kotlinlang.org/docs/multiplatform.html) | Android, iOS, web, desktop | Kotlin | Apache 2.0 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
 `*` Native support, no external frameworks or plugins required.
 
 Based on the above comparison, the following conclusions can be made:
 - If we also want to support web and desktop platforms, in addition to mobile, that limits our selection as not all frameworks support them natively. Some may have external frameworks or plugins to provide support for additional platforms, but that poses a potential risk of abandonment or incomplete support.
-- Most frameworks use Javascript. It would be wise to stick with Javascript since it would allow for easier migration between frameworks if necessary. Additionally, it would make finding contributors easier as Javascript is very common.
+- A lot of frameworks just use a web view as a shell and the whole app is a pure website. This will always feel subpar compared to a native app. It would be wise to chose a framework that has a native UI experience.
+- For Xamarin, .NET or C# development is required so may not be the best choice for our potential contributor base. Also, it would likely rule out the potential for integrating a Java-based Bisq instance into the Android mobile client.
+- For KMP, a majority of shared code is written in Kotlin with a small UI layer written in native code (i.e. Swift for iOS, Kotlin for Android). This would give us the best of both worlds (shared code and native experience). The extra step of having to develop a thin UI layer in separate languages is likely worth while and should not be too much added effort.
+
+As a result, it makes the most sense to utilize Kotlin multi platform as it gives us the most benefits and should meet all our needs.
 
 ## Necessary Libraries
-We need to consider if there are necessary libraries available for Javascript, particularly for mobile.
-| Library | Available? | Reference |
-| :------ | :--------: | :-------- |
-| gRPC | :heavy_check_mark: | https://www.npmjs.com/package/@grpc/grpc-js | 
-| Tor | :heavy_check_mark: | https://start9labs.medium.com/introducing-capacitor-tor-a-capacitor-plugin-for-integrating-tor-into-ionic-apps-c783166067df |
+For the native code (i.e. Swift for iOS, Kotlin for Android), there should be no problem finding necessary libraries. The only concern may be Tor support on iOS. However, other Bitcoin/Lightning wallet apps have integrated Tor support so it may not be an issue.
+
+For the shared code base being implemented in Kotlin, there should be no problem finding necessary libraries.
 
 ## Security Concerns
 
 ### Malicious Third Party Packages
-A major concern when using a Javascript based framework is malicious third party packages being included inadvertently, like have been introduced into npm in the past. Like is done with Bisq by utilizing Gradle Witness to verify dependencies, there is a tool that will verify npm packages, as described [here](https://hackernoon.com/what-if-we-could-verify-npm-packages-c2a319cff758). Also, [BitcoinJS](https://github.com/bitcoinjs/bitcoinjs-lib) is a popular Bitcoin Javascript library from which we could use as an example of how to include/verify dependent packages.
+A major concern, particularly with Bitcoin software, is malicious third party packages being included inadvertently. Since KMP uses Gradle as its build tool, we should be able to utilize Gradle witness to verify dependencies, like is done with Bisq.
 
 ### Web Application Security Risks
 When developing a web application, there are security risks to consider such as those detailed by the [OWASP top 10](https://owasp.org/www-project-top-ten/). These risks will need to be considered during development and undergo in depth security testing before we could be confident releasing a web application.
 
 ## UI Design
-Ideally, we should attempt to incorporate the UI designs provided by Pedro, as shown in [this proposal](https://github.com/bisq-network/proposals/issues/139).
+Ideally, we should attempt to incorporate the UI designs provided by Pedro, as shown [here](https://xd.adobe.com/view/4a29f37e-90fa-411c-8ca9-9d842ac65d98-1f7a/).
 
 ## Communicating with the Bisq Client
 Communication will be done via the GRPC API using a localhost socket or over Tor to the Bisq client using password authentication. This will allow running Bisq either locally or remotely. To eliminate encryption concerns, there will be no support for non-localhost socket connections.
