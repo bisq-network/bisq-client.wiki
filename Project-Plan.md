@@ -10,12 +10,12 @@ To develop a fully featured cross-platform graphical user interface to the Bisq 
 - Support Android-based alternatives, primarily CalyxOS and GrapheneOS.
 
 # Milestones
-In order to iterate towards a fully featured app, milestones are defined with incremental functionality. Each milestone is intended to be completed sequentially and may be delivered across several releases. Note, features not specifically mentioned in any milestone may be added during a milestone to complement another feature or on an as-needed basis. Initially the target audience will be mobile users as we need to improve upon the existing mobile app. It will likely not be targeted for other platforms until we have implemented enough functionality to be considered a suitable alternative to the existing desktop client.
+In order to iterate towards a fully featured mobile app, milestones are defined with incremental functionality. Each milestone is intended to be completed sequentially and may be delivered across several releases. Note, features not specifically mentioned in any milestone may be added during a milestone to complement another feature or on an as-needed basis. The initial target audience will be mobile users as we need to improve upon the existing mobile app. It will likely not be targeted for other platforms until we have implemented enough functionality to be considered a suitable alternative to the existing desktop client. Future milestones not listed here will add support for other platforms.
 
 ## Milestone 1: Proof of Concept (PoC)
 The PoC demonstrates the capabilities of the framework chosen for the project and whether it is a suitable choice. It consists of the initial project structure and a basic themed UI for iOS and Android.
 
-## Milestone 2: Minimum viable product (MVP)
+## Milestone 2: Minimum Viable Product (MVP)
 To be considered an MVP, we need the equivalent feature set to the existing mobile app - receive notifications of important events. The following features are to be included in this milestone:
 - Receive notification alerts (e.g. new offer, offer taken, trade status changed, message received, etc)
 
