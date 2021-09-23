@@ -122,7 +122,3 @@ List of valid values for the field notificationType:
 | FINANCIAL  | An offer over x $ has been made  | financial notification |
 | SETUP_CONFIRMATION  | (no message) | setup terminated |
 | ERASE  | (no message)  | erases all settings and and all notifications |
-
-### Open Source and replicating the functionality
-The two mobile Apps and the Bisq notification node are open source, using the [AGPL license](https://en.wikipedia.org/wiki/GNU_Affero_General_Public_License).
-A user that wants to compile and run the mobile Apps himself and receive notifications, would need to set up his own Bisq notification node, because he needs the certifications files from Apple / Google.
