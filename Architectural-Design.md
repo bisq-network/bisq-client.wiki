@@ -1,0 +1,1 @@
+[This article](https://danielebaroncelli.medium.com/the-future-of-apps-declarative-uis-with-kotlin-multiplatform-d-kmp-part-1-3-c0e1530a5343) describes a declarative UI approach using the MVI pattern. See [this repo](https://github.com/dbaroncelli/D-KMP-sample/) as an example implementation.
