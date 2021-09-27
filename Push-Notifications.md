@@ -1,4 +1,3 @@
-## Push Notifications
 Push notifications allow the user to receive alerts about important events while the app is not running. The initial implementation will only support Apple's APNS notification service for iOS and Google's FCM notification service for Android.  Notifications are sent from the Bisq desktop app to a Bisq notification node that acts as proxy to the push notification service.
 
 <img width="693" alt="Push Notification Flow" src="https://user-images.githubusercontent.com/5642225/42046079-59fafaa8-7afd-11e8-92c1-e808640c7eca.png">
