@@ -12,7 +12,7 @@ There are numerous frameworks available so an evaluation and comparison is neces
 | [NativeScript](https://nativescript.org) | Android, iOS | JavaScript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_multiplication_x: |
 | [Framework7](https://framework7.io) | Android, iOS, web, desktop | Javascript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_multiplication_x: |
 | [Meteor](https://www.meteor.com) | Android, iOS, web, desktop | Javascript | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_multiplication_x: |
-| [Kotlin Multiplatform Mobile (KMM)](https://kotlinlang.org/docs/multiplatform.html) | Android, iOS, web, desktop | Kotlin | Apache 2.0 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [Kotlin MultiPlatform (KMP)](https://kotlinlang.org/docs/multiplatform.html) | Android, iOS, web, desktop | Kotlin | Apache 2.0 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
 `*` Native support, no external frameworks or plugins required.
 
@@ -20,7 +20,7 @@ Based on the above comparison, the following conclusions can be made:
 - If we also want to support web and desktop platforms, in addition to mobile, that limits our selection as not all frameworks support them natively. Some may have external frameworks or plugins to provide support for additional platforms, but that poses a potential risk of abandonment or incomplete support.
 - A lot of frameworks just use a web view as a shell and the whole app is a pure website. This will always feel subpar compared to a native app. It would be wise to chose a framework that has a native UI experience.
 - For Xamarin, .NET or C# development is required so may not be the best choice for our potential contributor base. Also, it would likely rule out the potential for integrating a Java-based Bisq instance into the Android mobile client.
-- For KMM, a majority of shared code is written in Kotlin with a small UI layer written in native code (i.e. Swift for iOS, Kotlin for Android). This would give us the best of both worlds (shared code and native experience). The extra step of having to develop a thin UI layer in separate languages is likely worth while and should not be too much added effort.
+- For KMP, a majority of shared code is written in Kotlin with a small UI layer written in native code (i.e. Swift for iOS, Kotlin for Android). This would give us the best of both worlds (shared code and native experience). The extra step of having to develop a thin UI layer in separate languages is likely worth while and should not be too much added effort.
 
 As a result, it makes the most sense to utilize Kotlin multi platform as it gives us the most benefits and should meet all our needs.
 
@@ -32,7 +32,7 @@ For the shared code base being implemented in Kotlin, there should be no problem
 ## Security Concerns
 
 ### Malicious Third Party Packages
-A major concern, particularly with Bitcoin software, is malicious third party packages being included inadvertently. Since KMM uses Gradle as its build tool, we should be able to utilize Gradle witness to verify dependencies, like is done with Bisq.
+A major concern, particularly with Bitcoin software, is malicious third party packages being included inadvertently. Since KMP uses Gradle as its build tool, we should be able to utilize Gradle witness to verify dependencies, like is done with Bisq.
 
 ### Web Application Security Risks
 When developing a web application, there are security risks to consider such as those detailed by the [OWASP top 10](https://owasp.org/www-project-top-ten/). These risks will need to be considered during development and undergo in depth security testing before we could be confident releasing a web application.
