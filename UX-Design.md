@@ -137,8 +137,28 @@ When selecting the Buy/Sell bottom navigation button, the user should be present
 **[No Designs Available Yet]**
 
 # Personal
+
+## Main
 <img src="https://user-images.githubusercontent.com/603793/136146489-00302ae9-ffa2-461a-aed0-d16be7231413.png" height="500">
+
+## Support
 <img src="https://user-images.githubusercontent.com/603793/136146555-7b044c14-f1e2-4e0e-8ff5-50f3c4c5e89f.png" height="500">
+
+## Settings
 <img src="https://user-images.githubusercontent.com/603793/136146615-d7b46f34-5da9-47f0-a856-dc31c218baa1.png" height="500">
+
+## Accounts
 <img src="https://user-images.githubusercontent.com/603793/136146674-5607c153-cda2-4139-8f25-3e7461035a65.png" height="500">
+
+### Comments
+- Connect to Mobile should not be here. Should be replaced with a new view to update/configure the paired remote Bisq node.
+
+## Governance
 <img src="https://user-images.githubusercontent.com/603793/136146730-b644bb31-6621-49f2-bd13-923f7fa587a3.png" height="500">
+
+### Comments
+- Network should not be here. Should be moved to Main menu.
+
+## Comments
+- Need to add a view that allows the user to update/configure the paired remote Bisq node.
+- Need to add a view that lists received notifications (i.e. push notifications) such as price alert, new offer, offer taken, trade status changed, dispute message, etc. These received notifications must expand to show further details including notification type, notification message, notification occurred timestamp, notification received timestamp. Also need to be able to delete all notifications or mark all as read.
