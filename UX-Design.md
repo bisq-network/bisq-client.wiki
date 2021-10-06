@@ -1,18 +1,37 @@
-The views shown here were taken from [these mockups](https://xd.adobe.com/view/4a29f37e-90fa-411c-8ca9-9d842ac65d98-1f7a/).
+It is important to have a consistent and visually appealing UX design throughout the application and across different platforms. As a result, it is necessary to have design mockups created before implementing any new UI views or components.
 
-A click through demo video is also available [here](https://user-images.githubusercontent.com/603793/136141269-c02256f6-a6e4-4b71-8307-16644af954e0.mp4).
+Currently, we have a [mockup](https://xd.adobe.com/view/4a29f37e-90fa-411c-8ca9-9d842ac65d98-1f7a/) for a mobile app, for which the views shown below were taken from. A click through demo video is also available [here](https://user-images.githubusercontent.com/603793/136141269-c02256f6-a6e4-4b71-8307-16644af954e0.mp4). Mockups for a desktop and web app will need to be created at a later time.
 
-# Startup Views
+_Note, more info about typeface and color scheme can be found in https://raw.githubusercontent.com/bisq-network/bisq-design/master/bisq-refresh.pdf._
+
+# Initialization Views
+The initialization views present information to the user regarding the status of connecting to the Tor, Bitcoin, and Bisq networks. They are only applicable if/when we integrate a full Bisq node into the mobile app.
+
 <img src="https://user-images.githubusercontent.com/603793/136141676-23e92e83-2505-4c55-9be5-e36804320075.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136142521-01fe6518-99c5-4a14-a4be-8d0a9257d3b1.png" height="500">
 
 # Onboarding Views
+The onboarding views walk the user through the process of connecting to and setting up their Bisq node.
 
 ## Welcome / Overview
 <img src="https://user-images.githubusercontent.com/603793/136142665-607739a7-db3c-425a-8d50-f7a66c4bbd97.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136142788-c4002a2e-aa71-4ef0-bce4-1b6e20a921c5.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136142859-f4c5db95-9994-46ce-bbe9-15d78a9c298a.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136142912-f4850935-61c8-4c31-8794-4ca05a026f4d.png" height="500">
+
+Comments:
+- Missing a view that should come first mentioning the need to pair the mobile app with a remote Bisq node.
+- The order of these views should be as follows:
+  1. Pair Remote Bisq Node
+  1. Backup Seed Words
+  1. Protect Your Wallet
+  1. Fund Security Deposit
+  1. Create Trading Account
+
+# Pairing Views
+The pairing views walk the user through the process of connecting the mobile app to their remote Bisq node. These views are necessary until we integrate a full Bisq node into the mobile app.
+
+**[Not Implemented]**
 
 ## Fund Bitcoin Wallet
 <img src="https://user-images.githubusercontent.com/603793/136143535-b122343e-68f2-45f7-ab34-8d52b026475d.png" height="500">
