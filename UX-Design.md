@@ -34,7 +34,7 @@ Now that you are connected to your Bisq node, you need to go through a few steps
   1. Protect Your Wallet
   1. Fund Bitcoin Wallet
   1. Create Trading Account
-- Perhaps it would make sense to show dots below the gallery images to better indicate how many steps there are in total.
+- Perhaps it would make sense to show dots or separate the line below the gallery images to better indicate how many steps there are in total.
 
 ## Backup Seed Words
 <img src="https://user-images.githubusercontent.com/603793/136144194-a3eb9667-4a65-4d73-bcdc-a40bda6e539b.png" height="500">
