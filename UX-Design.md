@@ -4,12 +4,6 @@ Currently, we have a [mockup](https://xd.adobe.com/view/4a29f37e-90fa-411c-8ca9-
 
 _Note, more info about typeface and color scheme can be found in https://raw.githubusercontent.com/bisq-network/bisq-design/master/bisq-refresh.pdf._
 
-# Initialization Views
-The initialization views present information to the user regarding the status of connecting to the Tor, Bitcoin, and Bisq networks. They are only applicable if/when we integrate a full Bisq node into the mobile app.
-
-<img src="https://user-images.githubusercontent.com/603793/136141676-23e92e83-2505-4c55-9be5-e36804320075.png" height="500">
-<img src="https://user-images.githubusercontent.com/603793/136142521-01fe6518-99c5-4a14-a4be-8d0a9257d3b1.png" height="500">
-
 # Onboarding Views
 The onboarding views walk the user through the process of connecting to and setting up their Bisq node.
 
