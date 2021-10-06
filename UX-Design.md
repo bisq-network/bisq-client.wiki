@@ -35,40 +35,66 @@ Now that you are connected to your Bisq node, you need to go through a few steps
   1. Fund Bitcoin Wallet
   1. Create Trading Account
 - Perhaps it would make sense to show dots or separate the line below the gallery images to better indicate how many steps there are in total.
+- The current design only shows the process of creating a new Bitcoin wallet. It would be beneficial to allow the user to import an existing wallet (i.e. from seed words).
 
 ## Backup Seed Words
+Upon creating a new wallet, the first step the user needs to take is to backup their seed words so that it can be recovered later. A common approach with Bitcoin wallets is to show the user the seed words and let them write them down, then quiz them on each word in a random sequence to ensure they backed it up correctly. Although not necessary, this is highly recommended. However, they should be able to do this at a later time if they choose to not do it at this time.
+
 <img src="https://user-images.githubusercontent.com/603793/136144194-a3eb9667-4a65-4d73-bcdc-a40bda6e539b.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136144291-cd137f90-3e77-4d28-b38e-1059b536f04b.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136144338-c0b4e06d-8ea4-4ae1-b617-6e6befa06f31.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136144401-458eb9b5-13ef-4d29-82a3-5f4ac9039e32.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136144451-4349bff0-cfc0-44a8-86f4-ad83a2949853.png" height="500">
 
+### Comments
+- The step number at the top should be "1".
+- The next step in the final view should be to "Protect Your Wallet".
+
 ## Protect Your Wallet
+After creating a new wallet and backing up the seed words, the next step is to protect the wallet by securing it with a password. Although not necessary, this is highly recommended. However, they should be able to do this at a later time if they choose to not do it at this time.
+
 <img src="https://user-images.githubusercontent.com/603793/136143940-dda7ea7b-4a44-43d7-a75c-d45375e4e736.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136144002-979057b4-f693-4640-b813-c3faf9c3003a.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136144057-34ecc0cf-a967-4d51-957f-3cf8796fdeb4.png" height="500">
 
+### Comments
+- The next step in the final view should be to "Fund Bitcoin Wallet".
+
 ## Fund Bitcoin Wallet
+The Bitcoin wallet needs to have a small amount to cover the security deposit for the first trade. We need to show a QR code to allow the user to scan the address from another device or to copy and transfer the address by other means.
+
 <img src="https://user-images.githubusercontent.com/603793/136143535-b122343e-68f2-45f7-ab34-8d52b026475d.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136143682-2a339e76-56d6-4ad0-81a3-26ba13332ce7.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136143743-017056f6-bce2-4226-9446-103644b3a4dc.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136143840-0fb22068-b831-4941-a177-29d402765ea8.png" height="500">
 
+### Comments
+- The step number at the top should be "3".
+- The next step in the final view should be to "Create Trading Account".
+
 ## Create Trading Account
+Finally, in order to make or take an offer, the user will need to create an initial trading account. Although the user can have multiple trading accounts for both national and crypto currencies, we only need to setup their first account here to get them started. More accounts can be created later.
+
 <img src="https://user-images.githubusercontent.com/603793/136144768-e4bab6c5-5a66-4b08-bdda-8caad609c040.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136144834-5ed90ad8-e785-4159-b3ef-2b1cee1b5389.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136144887-f0fb2b21-55bb-4e2f-b064-2034730329bf.png" height="500">
 
-# Start
+### Comments
+- Still need to mock up the design of the account creation view.
+- The button in the final view should be "Go to Dashboard", rather than "Go to Home".
+
+# Dashboard
+The dashboard view presents an overview of important information.
+
 <img src="https://user-images.githubusercontent.com/603793/136144962-3805f8fe-1203-4cac-9830-174e1a74921a.png" height="500">
+
+### Comments
+- The title of the bottom navigation button should be "Dashboard", rather than "Home".
 
 # Create Offer
 <img src="https://user-images.githubusercontent.com/603793/136145022-6212cef6-fc46-479b-a449-85de987fcf7b.png" height="500">
-<img src="https://user-images.githubusercontent.com/603793/136145084-adf6967e-8cb8-45bf-8cba-69fce90d6007.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136145121-6db78d11-9f8c-4f5f-b4a3-ddcc3a3ce25e.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136145166-595f6ace-cd7d-42fa-8dbf-e68e6321ee18.png" height="500">
-<img src="https://user-images.githubusercontent.com/603793/136145210-f14614ba-6e80-499e-96d3-4605eeffb103.png" height="500">
-<img src="https://user-images.githubusercontent.com/603793/136145263-c709e78c-145f-45ae-a3cb-56e3a4c43c35.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136145314-f498d02b-f723-4d41-8650-fba3167a05f6.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136145365-74923c4a-6c97-47e7-99cf-a2b274f7492e.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136146782-de042c75-3aa1-4e60-ae53-3d4d21b4dab5.png" height="500">
@@ -76,14 +102,21 @@ Now that you are connected to your Bisq node, you need to go through a few steps
 <img src="https://user-images.githubusercontent.com/603793/136145603-19329202-8055-4964-afdd-36e52283fb47.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136145656-7df24178-ca02-411b-b666-08d0a1236c48.png" height="500">
 
+### Comments
+- Should be able to manually enter the amount of bitcoin to buy and how much to pay for it in the 3rd and 4th views.
+- The text on the first view needs to be updated. Not sure that it makes sense to mention "Bisq allows you to buy or sell Bitcoin peer-2-peer, without any intermediaries or man-in-the-middle." here. Maybe just "Select the type of offer you want to create."
+- The text on view 7 needs to be updated. It is funding the wallet not creating a trading account so should just remove the text "To start trading, please create a trading account. This account is where the funds will be sent from when performing a Bitcoin trade." or change it to something more applicable.
+
 # Buy / Sell
+When selecting the Buy/Sell bottom navigation button, the user should be presented with options to select whether they are buying or selling bitcoin.
+
 <img src="https://user-images.githubusercontent.com/603793/136145821-e8601a58-6dc2-49bd-8cd1-15550cea53df.png" height="500">
 
 ## Buy
 <img src="https://user-images.githubusercontent.com/603793/136145883-ac239c5c-b684-40d5-8ae1-9ab339fc5993.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136145947-acaff47e-19bb-4e9f-9712-27c7efba6031.png" height="500">
-<img src="https://user-images.githubusercontent.com/603793/136146010-6d55d7ee-3d3f-4bc2-91ae-b337c28aaff3.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136146073-d5fbdae8-dfeb-4c53-964e-3e268bf7c1d3.png" height="500">
+<img src="https://user-images.githubusercontent.com/603793/136146010-6d55d7ee-3d3f-4bc2-91ae-b337c28aaff3.png" height="500">
 
 # Take Offer
 <img src="https://user-images.githubusercontent.com/603793/136146125-f9b4060b-56f8-41db-ad01-98a03d00ed06.png" height="500">
@@ -94,6 +127,14 @@ Now that you are connected to your Bisq node, you need to go through a few steps
 <img src="https://user-images.githubusercontent.com/603793/136146317-e2b2852d-e75f-4e8d-b303-9d736fcc52f0.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136146374-2226b41d-5f03-4b39-9451-a8808340f056.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136146423-44026ce3-5fe2-4e73-b712-22a08d0dfb0f.png" height="500">
+
+# Portfolio
+
+**[No Designs Available Yet]**
+
+# Wallet
+
+**[No Designs Available Yet]**
 
 # Personal
 <img src="https://user-images.githubusercontent.com/603793/136146489-00302ae9-ffa2-461a-aed0-d16be7231413.png" height="500">
