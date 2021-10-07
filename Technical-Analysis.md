@@ -22,7 +22,7 @@ Based on the above comparison, the following conclusions can be made:
 - For Xamarin, .NET or C# development is required so may not be the best choice for our potential contributor base. Also, it would likely rule out the potential for integrating a Java-based Bisq instance into the Android mobile client.
 - For KMP, a majority of shared code is written in Kotlin with a small UI layer written in native code (i.e. Swift for iOS, Kotlin for Android). This would give us the best of both worlds (shared code and native experience). The extra step of having to develop a thin UI layer in separate languages is likely worth while and should not be too much added effort.
 
-As a result, it makes the most sense to utilize Kotlin multi platform as it gives us the most benefits and should meet all our needs.
+As a result, it makes the most sense to utilize Kotlin Multi Platform as it gives us the most benefits and should meet all our needs.
 
 ## Necessary Libraries
 For the native code (i.e. Swift for iOS, Kotlin for Android), there should be no problem finding necessary libraries. The only concern may be Tor support on iOS. However, other Bitcoin/Lightning wallet apps have integrated Tor support so it may not be an issue.
@@ -37,8 +37,8 @@ A major concern, particularly with Bitcoin software, is malicious third party pa
 ### Web Application Security Risks
 When developing a web application, there are security risks to consider such as those detailed by the [OWASP top 10](https://owasp.org/www-project-top-ten/). These risks will need to be considered during development and undergo in depth security testing before we could be confident releasing a web application.
 
-## UI Design
-Ideally, we should attempt to incorporate the UI designs provided by Pedro, as shown [here](https://xd.adobe.com/view/4a29f37e-90fa-411c-8ca9-9d842ac65d98-1f7a/).
+## UX Design
+Ideally, we should incorporate the designs provided by Pedro - which are described in [UX Design](https://github.com/bisq-network/bisq-client/wiki/UX-Design).
 
 ## Communicating with the Bisq Client
 Communication will be done via the GRPC API using a localhost socket or over Tor to the Bisq client using password authentication. This will allow running Bisq either locally or remotely. To eliminate encryption concerns, there will be no support for non-localhost socket connections.
