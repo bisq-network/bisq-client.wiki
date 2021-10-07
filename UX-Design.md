@@ -13,6 +13,15 @@ The initialization view presents information to the user regarding the status of
 
 <img src="https://user-images.githubusercontent.com/603793/136141676-23e92e83-2505-4c55-9be5-e36804320075.png" height="500">
 
+## Legacy Pairing Process
+
+For the proof-of-concept (v0.1), we need a pairing process that is similar to that of the existing mobile app. However, for our initial release (v1.0), we will need a new [pairing process](#pairing-process).
+
+**[No Designs Available Yet]**
+
+Requirements:
+- A wizard-like pairing process that walks the user through the steps of pairing the Bisq desktop client to the mobile app by showing a QR code on the mobile app that gets scanned from the desktop app. If the user is unable to scan the QR code, we need to allow the user to transfer the pairing code (e.g. by emailing it to themself) and manually enter it into the Bisq desktop client.
+
 ## Pairing Process
 The pairing process walks the user through the steps necessary to connect the mobile app to their remote Bisq node.
 
