@@ -4,6 +4,9 @@ Currently, we have a [mockup](https://xd.adobe.com/view/4a29f37e-90fa-411c-8ca9-
 
 _Note, more info about typeface and color scheme can be found in https://raw.githubusercontent.com/bisq-network/bisq-design/master/bisq-refresh.pdf._
 
+# Initial Setup Flow
+<img src="https://user-images.githubusercontent.com/603793/136339862-c27ffff3-0189-4220-8c54-d558361c3ea7.png" height="500">
+
 # Initial Setup
 The initial setup walks the user through the process of connecting to and setting up their Bisq node.
 
