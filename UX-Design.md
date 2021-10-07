@@ -1,17 +1,15 @@
 It is important to have a consistent and visually appealing UX design throughout the application and across different platforms. As a result, it is necessary to have design mockups created before implementing any new UI views or components.
 
-Currently, we have a [mockup](https://xd.adobe.com/view/4a29f37e-90fa-411c-8ca9-9d842ac65d98-1f7a/) for a mobile app, for which the views shown below were taken from. A click through demo video is also available [here](https://user-images.githubusercontent.com/603793/136141269-c02256f6-a6e4-4b71-8307-16644af954e0.mp4). Mockups for a desktop and web app will need to be created at a later time.
+Currently, we have a [mockup](https://xd.adobe.com/view/4a29f37e-90fa-411c-8ca9-9d842ac65d98-1f7a/) for a mobile app, for which the views shown below were taken from. A click through demo video is also available [here](https://user-images.githubusercontent.com/603793/136141269-c02256f6-a6e4-4b71-8307-16644af954e0.mp4). Older mockups for a desktop app can be found [here](https://raw.githubusercontent.com/bisq-network/bisq-design/master/bisq-refresh.pdf), though we will likely want newer mockups that are consistent with the mobile mockups. A web app mockup will need to be created at a later time.
 
-_Note, more info about typeface and color scheme can be found in https://raw.githubusercontent.com/bisq-network/bisq-design/master/bisq-refresh.pdf._
+# Startup Actions
+Startup actions consist of everything necessary to get setup and allow the user to start trading on Bisq.
 
-# Initial Setup Flow
-<img src="https://user-images.githubusercontent.com/603793/136339862-c27ffff3-0189-4220-8c54-d558361c3ea7.png" height="500">
+## Flow
+<img src="https://user-images.githubusercontent.com/603793/136434310-a7d91c82-1eb5-40e0-8cad-50315fa52b4a.png" height="500">
 
-# Initial Setup
-The initial setup walks the user through the process of connecting to and setting up their Bisq node.
-
-## Pairing
-The pairing views walk the user through the process of connecting the mobile app to their remote Bisq node. Since we are not yet integrating a full Bisq node into the mobile app, this is the first step before the user can setup their Bisq node (done in subsequent views).
+## Pairing Process
+The pairing process walks the user through the steps necessary to connect the mobile app to their remote Bisq node.
 
 **[No Designs Available Yet]**
 
@@ -19,7 +17,20 @@ Requirements:
 - A wizard-like pairing process that walks the user through the steps of pairing the mobile app to their Bisq node. A QR code should be shown on the Bisq desktop client that gets scanned from the mobile app. The QR code contains information about connecting to the node via Tor (i.e. Tor onion address), and the user must then enter the password. Also, we need to allow for manually inputting the Tor onion address in case the user does not want to (or not able to) use their camera to scan the QR code or if they are unable to generate a QR code such as when running a headless Bisq daemon.
 - Need the ability to skip this process and be taken to the starting view, with the ability to return to it later. This is to allow users to try out the app first without having to pair it.
 
-## Welcome / Overview
+## New/Load Selection Process
+If the Bisq node is not already configured (i.e. wallet not setup), we need to present the user with options to either setup a new Bisq instance or load a backup from another Bisq instance.
+
+**[No Designs Available Yet]**
+
+## Load Backup Process
+If the user chooses to load a backup from another instance, we need to prompt for the location of the backup (i.e. local storage or cloud storage) and transfer it to the Bisq node.
+
+**[No Designs Available Yet]**
+
+## Initial Setup Process
+The initial setup walks the user through the process of setting up their Bisq node.
+
+### Welcome / Overview
 The welcome/overview view consists of a gallery-style view showing the user what steps are necessary for the initial setup. These are to be shown after pairing with the Bisq node if it has not already been setup.
 
 <img src="https://user-images.githubusercontent.com/603793/136142665-607739a7-db3c-425a-8d50-f7a66c4bbd97.png" height="500">
@@ -27,7 +38,7 @@ The welcome/overview view consists of a gallery-style view showing the user what
 <img src="https://user-images.githubusercontent.com/603793/136142859-f4c5db95-9994-46ce-bbe9-15d78a9c298a.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136142912-f4850935-61c8-4c31-8794-4ca05a026f4d.png" height="500">
 
-### Comments
+#### Comments
 - The wording at the top needs to be changed slightly:<br />
 ~~Now that you are connected to the network, you need to go through a few of steps before initiating your first trade.~~<br />
 Now that you are connected to your Bisq node, you need to go through a few steps before initiating your first trade.
@@ -40,7 +51,7 @@ Now that you are connected to your Bisq node, you need to go through a few steps
 - Perhaps it would make sense to show dots or separate the line below the gallery images to better indicate how many steps there are in total.
 - The current design only shows the process of creating a new Bitcoin wallet. It would be beneficial to allow the user to import an existing wallet (i.e. from seed words).
 
-## Backup Seed Words
+### Backup Seed Words
 Upon creating a new wallet, the first step the user needs to take is to backup their seed words so that it can be recovered later. A common approach with Bitcoin wallets is to show the user the seed words and let them write them down, then quiz them on each word in a random sequence to ensure they backed it up correctly. Although not necessary, this is highly recommended. However, they should be able to do this at a later time if they choose to not do it at this time.
 
 <img src="https://user-images.githubusercontent.com/603793/136144194-a3eb9667-4a65-4d73-bcdc-a40bda6e539b.png" height="500">
@@ -49,21 +60,21 @@ Upon creating a new wallet, the first step the user needs to take is to backup t
 <img src="https://user-images.githubusercontent.com/603793/136144401-458eb9b5-13ef-4d29-82a3-5f4ac9039e32.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136144451-4349bff0-cfc0-44a8-86f4-ad83a2949853.png" height="500">
 
-### Comments
+#### Comments
 - The step number at the top should be "1".
 - The next step in the final view should be to "Protect Your Wallet".
 
-## Protect Your Wallet
+### Protect Your Wallet
 After creating a new wallet and backing up the seed words, the next step is to protect the wallet by securing it with a password. Although not necessary, this is highly recommended. However, they should be able to do this at a later time if they choose to not do it at this time.
 
 <img src="https://user-images.githubusercontent.com/603793/136143940-dda7ea7b-4a44-43d7-a75c-d45375e4e736.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136144002-979057b4-f693-4640-b813-c3faf9c3003a.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136144057-34ecc0cf-a967-4d51-957f-3cf8796fdeb4.png" height="500">
 
-### Comments
+#### Comments
 - The next step in the final view should be to "Fund Bitcoin Wallet".
 
-## Fund Bitcoin Wallet
+### Fund Bitcoin Wallet
 The Bitcoin wallet needs to have a small amount to cover the security deposit for the first trade. We need to show a QR code to allow the user to scan the address from another device or to copy and transfer the address by other means.
 
 <img src="https://user-images.githubusercontent.com/603793/136143535-b122343e-68f2-45f7-ab34-8d52b026475d.png" height="500">
@@ -71,18 +82,18 @@ The Bitcoin wallet needs to have a small amount to cover the security deposit fo
 <img src="https://user-images.githubusercontent.com/603793/136143743-017056f6-bce2-4226-9446-103644b3a4dc.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136143840-0fb22068-b831-4941-a177-29d402765ea8.png" height="500">
 
-### Comments
+#### Comments
 - The step number at the top should be "3".
 - The next step in the final view should be to "Create Trading Account".
 
-## Create Trading Account
+### Create Trading Account
 Finally, in order to make or take an offer, the user will need to create an initial trading account. Although the user can have multiple trading accounts for both national and crypto currencies, we only need to setup their first account here to get them started. More accounts can be created later.
 
 <img src="https://user-images.githubusercontent.com/603793/136144768-e4bab6c5-5a66-4b08-bdda-8caad609c040.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136144834-5ed90ad8-e785-4159-b3ef-2b1cee1b5389.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136144887-f0fb2b21-55bb-4e2f-b064-2034730329bf.png" height="500">
 
-### Comments
+#### Comments
 - Still need to mock up the design of the account creation view.
 - The button in the final view should be "Go to Dashboard", rather than "Go to Home".
 
