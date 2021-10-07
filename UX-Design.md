@@ -190,6 +190,7 @@ The main view shows the high level categories.
 ### Comments
 - Should have a menu item "Network".
 - Should have a menu item "Notifications".
+- Should we put a menu item for peer messages here, or put it under Support?
 
 ## Support
 <img src="https://user-images.githubusercontent.com/603793/136146555-7b044c14-f1e2-4e0e-8ff5-50f3c4c5e89f.png" height="500">
