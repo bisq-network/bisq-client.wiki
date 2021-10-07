@@ -8,6 +8,8 @@ Startup actions consist of everything necessary to get setup and allow the user 
 ## Flow
 <img src="https://user-images.githubusercontent.com/603793/136434310-a7d91c82-1eb5-40e0-8cad-50315fa52b4a.png" height="500">
 
+## Initialization
+
 ## Pairing Process
 The pairing process walks the user through the steps necessary to connect the mobile app to their remote Bisq node.
 
