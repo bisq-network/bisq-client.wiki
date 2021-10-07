@@ -1,5 +1,7 @@
-The architectural design is a work-in-progress as more research is necessary.
+As detailed in the [Technical Analysis](https://github.com/bisq-network/bisq-client/wiki/Technical-Analysis), we will be using Kotlin Multi Platform (KMP) to develop a cross-platform application that is able to take advantage of shared code and a purely native user experience for each platform. This means a majority of shared code is written in Kotlin with a small UI layer written in native code (i.e. Swift for iOS, Kotlin for Android).
 
-[This article](https://danielebaroncelli.medium.com/the-future-of-apps-declarative-uis-with-kotlin-multiplatform-d-kmp-part-1-3-c0e1530a5343) describes a declarative UI approach using the MVI pattern. [This repo](https://github.com/dbaroncelli/D-KMP-sample/) is an example implementation.
+The new paradigm for native desktop and mobile development is a declarative UI design using the MVI (Model-View-Intent) pattern. Declarative UI essentially means describing how the UI should look like for the different states, without managing the state directly. This paradigm has been in use in the Javascript ecosystem for some time now, and is just becoming popular with native desktop and mobile development. [This article](https://danielebaroncelli.medium.com/the-future-of-apps-declarative-uis-with-kotlin-multiplatform-d-kmp-part-1-3-c0e1530a5343) describes a declarative UI design with KMP using the MVI pattern. [This repo](https://github.com/dbaroncelli/D-KMP-sample/) is an example implementation supporting mobile, desktop, and web clients. [This repo](https://github.com/JetBrains/compose-jb/tree/master/examples/todoapp) is another good example implementation.
 
-[This repo](https://github.com/JetBrains/compose-jb/tree/master/examples/todoapp) is another example implementation.
+<img src="https://user-images.githubusercontent.com/603793/136459237-8370bbe5-e499-47c9-aec9-7dfe0cc8b6b2.png" height="500">
+
+_**Figure 1:** Various components of a declarative UI design with KMP using the MVI pattern ([source](https://danielebaroncelli.medium.com/the-future-of-apps-declarative-uis-with-kotlin-multiplatform-d-kmp-part-1-3-c0e1530a5343))._
