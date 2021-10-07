@@ -6,9 +6,12 @@ Currently, we have a [mockup](https://xd.adobe.com/view/4a29f37e-90fa-411c-8ca9-
 Startup actions consist of everything necessary to get setup and allow the user to start trading on Bisq.
 
 ## Flow
-<img src="https://user-images.githubusercontent.com/603793/136434310-a7d91c82-1eb5-40e0-8cad-50315fa52b4a.png" height="500">
+<img src="https://user-images.githubusercontent.com/603793/136437914-c5402844-5602-49bf-802d-b49fc08dd9d2.png" height="500">
 
 ## Initialization
+The initialization view presents information to the user regarding the status of connecting to the Tor network. This is a necessary first step to be able to communicate with the remote Bisq node.
+
+<img src="https://user-images.githubusercontent.com/603793/136141676-23e92e83-2505-4c55-9be5-e36804320075.png" height="500">
 
 ## Pairing Process
 The pairing process walks the user through the steps necessary to connect the mobile app to their remote Bisq node.
