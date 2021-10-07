@@ -23,12 +23,14 @@ Requirements:
 - Need the ability to skip this process and be taken to the starting view, with the ability to return to it later. This is to allow users to try out the app first without having to pair it.
 
 ## New/Load Selection Process
-If the Bisq node is not already configured (i.e. wallet not setup), we need to present the user with options to either setup a new Bisq instance or load a backup from another Bisq instance.
+If the Bisq node is not already configured (i.e. wallet not setup), we need to present the user with options to either setup a new Bisq instance or load an application backup from another Bisq instance. Being able to load a backup would allow users to easily transfer all necessary data (i.e. Tor onion address, BTC/BSQ wallets, trades, disputes, and payment accounts) to a new Bisq node for a variety of reasons - such as hardware failure or replacement. However, we must make it clear that the user should not run multiple nodes with the same backup data, even if they don't run at the same time, as data may get corrupted in strange ways.
+
+Note, this assumes we add the capability to save/export the application backup from within the mobile app. We will need to ensure we encrypt its contents.
 
 **[No Designs Available Yet]**
 
 ## Load Backup Process
-If the user chooses to load a backup from another instance, we need to prompt for the location of the backup (i.e. local storage or cloud storage) and transfer it to the Bisq node.
+If the user chooses to load a backup, we need to prompt for the location of the backup (i.e. local storage or cloud storage) and decryption password, and then transfer it to the Bisq node.
 
 **[No Designs Available Yet]**
 
@@ -103,14 +105,38 @@ Finally, in order to make or take an offer, the user will need to create an init
 - The button in the final view should be "Go to Dashboard", rather than "Go to Home".
 
 # Dashboard
-The dashboard view presents an overview of important information.
+The dashboard view presents an overview of important information; such as wallet balances, trade summary, and watched currencies (i.e. BTC/USD, BTC/XMR, etc).
 
 <img src="https://user-images.githubusercontent.com/603793/136144962-3805f8fe-1203-4cac-9830-174e1a74921a.png" height="500">
 
-### Comments
+## Comments
 - The title of the bottom navigation button should be "Dashboard", rather than "Home".
 
-# Create Offer
+# Buy / Sell
+When selecting the Buy/Sell bottom navigation button, the user is presented with options to select whether they are buying or selling bitcoin.
+
+<img src="https://user-images.githubusercontent.com/603793/136145821-e8601a58-6dc2-49bd-8cd1-15550cea53df.png" height="500">
+
+## Buy
+Shows all offers available to buy bitcoin, with the ability to filter by currency and payment method. Also, the ability to view the offers in a list view or card view.
+
+<img src="https://user-images.githubusercontent.com/603793/136145883-ac239c5c-b684-40d5-8ae1-9ab339fc5993.png" height="500">
+<img src="https://user-images.githubusercontent.com/603793/136145947-acaff47e-19bb-4e9f-9712-27c7efba6031.png" height="500">
+<img src="https://user-images.githubusercontent.com/603793/136146073-d5fbdae8-dfeb-4c53-964e-3e268bf7c1d3.png" height="500">
+<img src="https://user-images.githubusercontent.com/603793/136146010-6d55d7ee-3d3f-4bc2-91ae-b337c28aaff3.png" height="500">
+
+## Sell
+Shows all offers available to sell bitcoin. Should be similar to the buy views shown above.
+
+## Take Offer
+When the user selects to take an open offer, details about the offer are shown and the user is prompted to confirm that they agree to take the offer.
+
+<img src="https://user-images.githubusercontent.com/603793/136146125-f9b4060b-56f8-41db-ad01-98a03d00ed06.png" height="500">
+<img src="https://user-images.githubusercontent.com/603793/136146189-3c459f54-7899-41c3-ab48-24c63bdf2f39.png" height="500">
+
+## Create Offer
+When the user chooses to create their own offer to buy or sell bitcoin, it walks them through the process step-by-step.
+
 <img src="https://user-images.githubusercontent.com/603793/136145022-6212cef6-fc46-479b-a449-85de987fcf7b.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136145121-6db78d11-9f8c-4f5f-b4a3-ddcc3a3ce25e.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136145166-595f6ace-cd7d-42fa-8dbf-e68e6321ee18.png" height="500">
@@ -126,36 +152,26 @@ The dashboard view presents an overview of important information.
 - The text on the first view needs to be updated. Not sure that it makes sense to mention "Bisq allows you to buy or sell Bitcoin peer-2-peer, without any intermediaries or man-in-the-middle." here. Maybe just "Select the type of offer you want to create."
 - The text on view 7 needs to be updated. It is funding the wallet not creating a trading account so should just remove the text "To start trading, please create a trading account. This account is where the funds will be sent from when performing a Bitcoin trade." or change it to something more applicable.
 
-# Buy / Sell
-When selecting the Buy/Sell bottom navigation button, the user should be presented with options to select whether they are buying or selling bitcoin.
-
-<img src="https://user-images.githubusercontent.com/603793/136145821-e8601a58-6dc2-49bd-8cd1-15550cea53df.png" height="500">
-
-## Buy
-<img src="https://user-images.githubusercontent.com/603793/136145883-ac239c5c-b684-40d5-8ae1-9ab339fc5993.png" height="500">
-<img src="https://user-images.githubusercontent.com/603793/136145947-acaff47e-19bb-4e9f-9712-27c7efba6031.png" height="500">
-<img src="https://user-images.githubusercontent.com/603793/136146073-d5fbdae8-dfeb-4c53-964e-3e268bf7c1d3.png" height="500">
-<img src="https://user-images.githubusercontent.com/603793/136146010-6d55d7ee-3d3f-4bc2-91ae-b337c28aaff3.png" height="500">
-
-# Take Offer
-<img src="https://user-images.githubusercontent.com/603793/136146125-f9b4060b-56f8-41db-ad01-98a03d00ed06.png" height="500">
-<img src="https://user-images.githubusercontent.com/603793/136146189-3c459f54-7899-41c3-ab48-24c63bdf2f39.png" height="500">
-
 # Market
+When selecting the Market bottom navigation button, the user is prompted to select a currency and is presented with market data on that currency.
+
 <img src="https://user-images.githubusercontent.com/603793/136146232-d692a6c7-bbd2-4699-bf71-fcb2a4dc92cc.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136146317-e2b2852d-e75f-4e8d-b303-9d736fcc52f0.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136146374-2226b41d-5f03-4b39-9451-a8808340f056.png" height="500">
 <img src="https://user-images.githubusercontent.com/603793/136146423-44026ce3-5fe2-4e73-b712-22a08d0dfb0f.png" height="500">
 
 # Portfolio
+When selecting the Portfolio bottom navigation button, the user is presented with active trades, open offers, and completed trades.
 
 **[No Designs Available Yet]**
 
 # Wallet
+When selecting the Wallet bottom navigation button, the user is presented with the ability to send and receive funds.
 
 **[No Designs Available Yet]**
 
 # Personal
+When selecting the "person" icon in the top right corner, the user is presented with a main menu of options.
 
 ## Main
 <img src="https://user-images.githubusercontent.com/603793/136146489-00302ae9-ffa2-461a-aed0-d16be7231413.png" height="500">
