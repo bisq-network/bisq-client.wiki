@@ -15,12 +15,9 @@ The initialization view presents information to the user regarding the status of
 
 ## Legacy Pairing Process
 
-For the proof-of-concept (v0.1), we need a pairing process that is similar to that of the existing mobile app. However, for our initial release (v1.0), we will need a new [pairing process](#pairing-process).
+The legacy pairing process will be used in our PoC release (v0.1) and is similar to that of the existing mobile app. This will be different from the [pairing process](#pairing-process) for our MVP release (v1.0).
 
 **[No Designs Available Yet]**
-
-Requirements:
-- A wizard-like pairing process that walks the user through the steps of pairing the Bisq desktop client to the mobile app by showing a QR code on the mobile app that gets scanned from the desktop app. If the user is unable to scan the QR code, we need to allow the user to transfer the pairing code (e.g. by emailing it to themself) and manually enter it into the Bisq desktop client.
 
 ## Pairing Process
 The pairing process walks the user through the steps necessary to connect the mobile app to their remote Bisq node.
@@ -219,6 +216,6 @@ The network category view should contain information about the Bitcoin and Bisq 
 **[No Designs Available Yet]**
 
 ## Notifications
-This view lists received notifications (i.e. push notifications) such as price alert, new offer, offer taken, trade status changed, dispute message, etc. These received notifications must expand to show further details including notification type, notification message, notification occurred timestamp, notification received timestamp. Also need to be able to delete all notifications or mark all as read.
+This view lists received notifications (i.e. push notifications).
 
 **[No Designs Available Yet]**
