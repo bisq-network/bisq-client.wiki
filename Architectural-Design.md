@@ -13,12 +13,13 @@ The newest paradigm for native desktop and mobile development is a declarative U
 
 _**Figure 1:** Various components of a declarative UI design with KMP using the MVI pattern ([source](https://danielebaroncelli.medium.com/the-future-of-apps-declarative-uis-with-kotlin-multiplatform-d-kmp-part-1-3-c0e1530a5343))._
 
-## JetBrains Examples
-[This repo](https://github.com/JetBrains/compose-jb/tree/master/examples/todoapp) is a good example implementation supporting mobile, desktop, and web platforms.
-
 ## Food2Fork-KMM
-The best example implementation that I have seen thus far is the [Food2Fork-KMM](https://github.com/mitchtabian/Food2Fork-KMM) project that utilizes a clean architecture design and shares as much common code as possible, though has the view model within the platform specific layer - this provides a natively supported implementation.
+One of the best example implementation that I have seen thus far is the [Food2Fork-KMM](https://github.com/mitchtabian/Food2Fork-KMM) project that utilizes a clean architecture design and shares as much common code as possible, though has the view model within the platform specific layer - this provides a natively supported implementation.
 
 <img src="https://raw.githubusercontent.com/mitchtabian/Food2Fork-KMM/master/assets/clean_architecture_kmm.png" height="500">
 
 _**Figure 2:** Clean architecture design ([source](https://github.com/mitchtabian/Food2Fork-KMM))._
+
+## Other Examples
+- https://github.com/JetBrains/compose-jb/tree/master/examples/todoapp is a good example implementation supporting mobile, desktop, and web platforms.
+- https://github.com/joreilly/PeopleInSpace is another good example implementation supporting mobile, desktop, and web platforms.
