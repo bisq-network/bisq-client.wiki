@@ -20,6 +20,9 @@ One of the best example implementation that I have seen thus far is the [Food2Fo
 
 _**Figure 2:** Clean architecture design ([source](https://github.com/mitchtabian/Food2Fork-KMM))._
 
+## ACINQ Phoenix Bitcoin Wallet
+When building the [Phoenix wallet](https://github.com/ACINQ/phoenix) for iOS, ACINQ researched various options and decided to utilize KMM. They have a medium post [here](https://medium.com/@ACINQ/when-ios-cdf798d5f8ef) detailing their decisions.
+
 ## Other Examples
 - https://github.com/JetBrains/compose-jb/tree/master/examples/todoapp is a good example implementation supporting mobile, desktop, and web platforms.
 - https://github.com/joreilly/PeopleInSpace is another good example implementation supporting mobile, desktop, and web platforms.
