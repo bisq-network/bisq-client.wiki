@@ -1,5 +1,7 @@
 It is important to have a consistent and visually appealing UX design throughout the application and across different platforms. As a result, it is necessary to have design mockups created before implementing any new UI views or components.
 
+Ideally, we should strive to follow [Android design guidelines](https://developer.android.com/design/) and [iOS design guidelines](https://developer.apple.com/design/human-interface-guidelines/ios/overview/themes/) whenever possible.
+
 Currently, we have a [mockup](https://xd.adobe.com/view/4a29f37e-90fa-411c-8ca9-9d842ac65d98-1f7a/) for a mobile app, for which the views shown below were taken from. A click through demo video is also available [here](https://user-images.githubusercontent.com/603793/136141269-c02256f6-a6e4-4b71-8307-16644af954e0.mp4). Older mockups for a desktop app can be found [here](https://raw.githubusercontent.com/bisq-network/bisq-design/master/bisq-refresh.pdf), though we will likely want newer mockups that are consistent with the mobile mockups. A web app mockup will need to be created at a later time.
 
 # Startup Actions
