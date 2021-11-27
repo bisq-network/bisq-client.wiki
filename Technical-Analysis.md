@@ -25,7 +25,9 @@ Based on the above comparison, the following conclusions can be made:
 As a result, it makes the most sense to utilize Kotlin Multi Platform as it gives us the most benefits and should meet all our needs.
 
 ## Necessary Libraries
-For the native code (i.e. Swift for iOS, Kotlin for Android), there should be no problem finding necessary libraries. The only concern may be Tor support on iOS. However, other Bitcoin/Lightning wallet apps have integrated Tor support so it may not be an issue.
+For the native code (i.e. Swift for iOS, Kotlin for Android), there should be no problem finding necessary libraries. The only concern may be Tor support on iOS. However, other Bitcoin/Lightning wallet apps have integrated Tor support so it may not be an issue. A couple such libraries that provide Tor support are:
+- https://github.com/iCepa/Tor.framework
+- https://github.com/ursachec/CPAProxy
 
 For the shared code base being implemented in Kotlin, there should be no problem finding necessary libraries.
 
